@@ -5,10 +5,11 @@
 Twinkle Studio is an **illustration and animation** app for Android. Raster and vector drawing, frame-by-frame and
 tweened animation, comics, and pixel art live in one place, and everything runs on your device.
 
-**[Download the latest beta](https://github.com/mothstein/twinkle-studio/releases)**
+**[Download the latest build](https://github.com/mothstein/twinkle-studio/releases)**
 
-> **This is an early beta.** It has had limited testing on real devices, so expect bugs, and back up projects you care
-> about (*Pengaturan › Cadangkan semua proyek*).
+> **This is an early beta, and the newest build (0.9.2) is a debug build.** It has not been tested on real devices yet,
+> so expect bugs. It is signed with a different key than 0.5.0, so it **cannot be installed over 0.5.0**, and uninstalling
+> the old version deletes its projects. Back them up first (*Pengaturan › Cadangkan semua proyek*).
 
 ![A tweened animation on the layer timeline](images/timeline.png)
 
@@ -16,27 +17,44 @@ tweened animation, comics, and pixel art live in one place, and everything runs 
 |---|---|---|
 | ![The tool wheel, opened from the centre button](images/tool-wheel.png) | ![A video reference with a draft outline](images/rotoscoping.png) | ![Pixel art frames with onion skin](images/pixel-art.png) |
 
+| Study generated with the built-in brushes | New canvas | Tilemaps |
+|---|---|---|
+| ![A swirling night sky painted with thick oil brushes](images/painting.jpg) | ![The new canvas form with Raster and Vector workspaces and templates](images/new-canvas.png) | ![A pixel art tilemap and its tileset](images/tilemap.png) |
+
 ## Features
 
+**Two workspaces:** Raster and Vector, each for illustration, animation, or comics
+
+**61 templates:** paper and notebooks, pixel art, typography, brochures, logos, vector scenery, cards, social media, and comics
+
+![Some of the built-in templates](images/templates.jpg)
+
 **Drawing**
-- 47 raster brushes and 20 vector brushes, plus a Brush Studio for making your own
+- 85 raster brushes, including 38 for artists: graphite, charcoal, oils, thick impasto, watercolour, gouache, pastel, and sumi ink
+- 32 vector brushes, including calligraphy nibs, plus a Brush Studio for making your own raster brushes
 - Stroke stabilizer, stylus pressure, and palm rejection
 - Vector editing: Bézier nodes and handles, separate fill and stroke, boolean operations
+- Design tools: Bézier pen, align and distribute, guides and snapping, path operations, and paragraph text
 - Layers with groups, clipping masks, layer masks, and 18 blend modes
 - Selections, retouching, liquify, 29 filters, colour correction and colour grading
 
 **Animation**
 - **Traditional mode:** frame by frame on a filmstrip, with onion skin. Hold and drag to move or duplicate several frames
-- **Modern mode:** a layer timeline with keyframes, motion and shape tweens, easing, and looping
+- **Modern mode:** a layer timeline with keyframes, motion and shape tweens, easing, looping, and motion presets
 - **Rotoscoping:** pick part of a video and get a locked reference layer, matching sound, and an editable draft outline
 - **Sound:** import audio or record from the microphone, then trim and place it against the frames
 
 **Text, comics, and pixel art**
 - Text with outline, shadow, gradient, warp, and text on a path; convert it to vector shapes at any time
 - Multi-page comics with panel templates, speech balloons, and screentones
-- Pixel art with palettes, a pixel-perfect brush, and crisp enlarged export
+- Pixel art with palettes, tilemaps and tile brushes, animation tags, a pixel-perfect brush, and `.aseprite` import and export
 
-**Export:** PNG, JPEG, layered PSD, SVG, MP4, GIF, PNG sequence, sprite sheet, PDF, and CBZ
+**Export:** PNG (also transparent), JPEG, WebP, TIFF, SVG, layered PSD, OpenRaster, Aseprite, MP4, GIF, APNG, PNG sequence,
+sprite sheet, CBZ, and PDF with bleed and crop marks. CMYK is an approximation without an ICC profile, so ask for a proof print
+
+**Also:** a Gallery home screen widget and seasonal themes (Halloween, Winter, New Year, Valentine, Lunar New Year)
+
+![The 38 artist brushes](images/brushes.jpg)
 
 ## Install
 
@@ -50,10 +68,11 @@ To check your download, compare its SHA-256 hash with `SHA256SUMS.txt` in the sa
 
 ## Good to know
 
-- The app's interface is currently **in Indonesian only**.
+- The interface is available in **Indonesian and English**.
+- Projects saved by 0.9.2 cannot be opened in older versions.
 - Uninstalling the app also deletes the projects stored inside it, so make a backup first.
 - Images, audio, and video are chosen through the system file picker; the app does not ask for access to your gallery.
-- The internet is used only to search for and download fonts from Google Fonts. The microphone is used only for recording sound.
+- The internet is used only to search for and download fonts from Google Fonts. Cloud backup is switched off in this build. The microphone is used only for recording sound.
 
 ## Feedback
 
