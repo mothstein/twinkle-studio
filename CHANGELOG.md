@@ -5,8 +5,12 @@
 Seven languages, legal pages, and bug fixes on the way to 1.0.0. No new drawing tools in this version.
 
 - **New languages:** Simplified Chinese, Traditional Chinese, Japanese, Spanish, and Brazilian Portuguese, next to English and Indonesian. The app follows your system language and uses English for any other. Widgets and notifications are translated too.
+- **Translation percentage** in the language picker, so you can see how much of the app is translated.
 - **Terms, Privacy, and Legal pages** inside the app, in English and Indonesian.
 - **Paste button** next to text fields, for text written in another app. Typing Chinese and Japanese directly inside the app may not work yet.
+- **Seven new animation templates:** four ragdoll scenes (stairs, wrecking ball, pegboard, pile-up) and three octopus scenes with rippling arms.
+- Bones are now thin lines, so they no longer hide your drawing.
+- Live motion effects run faster when the drawing does not fill the canvas.
 - A project with one invalid number is no longer refused as damaged.
 - Settings are no longer lost if the app is closed while saving them.
 - Clearer English names where one word had two meanings.

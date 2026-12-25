@@ -23,7 +23,7 @@ frame-by-frame and skeleton animation, comics, and pixel art live in one place, 
 
 **Two workspaces:** Raster and Vector, each for illustration, animation, or comics
 
-**109 templates:** posable stickman actions, block-style characters, waving flags and storms at sea, paper and notebooks,
+**116 templates:** posable stickman actions, block-style characters, waving flags, storms at sea, swimming octopuses, paper and notebooks,
 pixel art, typography, brochures, logos, vector scenery, cards, social media, and comics
 
 ![Some of the built-in templates](images/templates.jpg)
