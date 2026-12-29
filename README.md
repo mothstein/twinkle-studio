@@ -2,28 +2,27 @@
 
 <img src="images/mr-twinkle.svg" alt="Mr. Twinkle, the white koala mascot of Twinkle Studio" height="160" align="right">
 
-Twinkle Studio is an **illustration and animation** app for Android. Raster and vector drawing,
+Twinkle Studio is an **illustration and animation** app for Android and Linux. Raster and vector drawing,
 frame-by-frame and skeleton animation, comics, and pixel art live in one place, and everything runs on your device.
 
-**[Download the latest build](https://github.com/mothstein/twinkle-studio/releases)**
+**[Website](https://mothstein.github.io/twinkle-studio/)** · **[Download](https://mothstein.github.io/twinkle-studio/#download)**
 
-> **This is a beta, and the newest build (0.9.9) is a debug build** that has only been tested on desktop, so expect bugs.
-> It installs as an update over 0.9.2 and later. It **cannot be installed over 0.5.0**, because that version was signed with a
-> different key. Uninstalling a version deletes its projects, so back them up first (*Settings › Back up all projects*).
+> **This is a beta for testing, free to use.** There is no stable version yet, because the code still needs a careful review by
+> experienced programmers. [Read why](https://mothstein.github.io/twinkle-studio/#not-yet). Expect bugs, and back up your projects
+> (*Settings › Back up all projects*). New versions install over 0.9.2 and later, but **not over 0.5.0**, which was signed with a
+> different key. Uninstalling a version deletes its projects.
 
-| Tool wheel | Rotoscoping | Pixel art |
+![Twinkle Studio 0.15.2 on a desktop, with the tool drawer open](docs/assets/img/desktop-drawer.webp)
+
+| Tools | Layers | Animation |
 |---|---|---|
-| ![The tool wheel, opened from the centre button](images/tool-wheel.png) | ![A video reference with a draft outline](images/rotoscoping.png) | ![Pixel art frames with onion skin](images/pixel-art.png) |
-
-| Study generated with the built-in brushes | New canvas | Tilemaps |
-|---|---|---|
-| ![A swirling night sky painted with thick oil brushes](images/painting.jpg) | ![The new canvas form with Raster and Vector workspaces and templates](images/new-canvas.png) | ![A pixel art tilemap and its tileset](images/tilemap.png) |
+| ![The tool drawer on a phone](docs/assets/img/phone-drawer.webp) | ![The layer panel on a phone](docs/assets/img/phone-layers.webp) | ![An animation on a phone](docs/assets/img/phone-animation.webp) |
 
 ## Features
 
 **Two workspaces:** Raster and Vector, each for illustration, animation, or comics
 
-**116 templates:** posable stickman actions, block-style characters, waving flags, storms at sea, swimming octopuses, paper and notebooks,
+**152 templates:** photography, posable stickman actions, block-style characters, waving flags, storms at sea, swimming octopuses, paper and notebooks,
 pixel art, typography, brochures, logos, vector scenery, cards, social media, and comics
 
 ![Some of the built-in templates](images/templates.jpg)
@@ -35,7 +34,7 @@ pixel art, typography, brochures, logos, vector scenery, cards, social media, an
 - Vector editing: Bézier nodes and handles, separate fill and stroke, boolean operations
 - Design tools: Bézier pen, align and distribute, guides and snapping, path operations, and paragraph text
 - Layers with groups, clipping masks, layer masks, and 18 blend modes
-- Selections, retouching, liquify, 40 filters, colour correction and colour grading
+- Selections, retouching, liquify, more than 100 effects, a Node Editor, colour correction and colour grading
 
 **Animation**
 - Frame by frame on a filmstrip, with onion skin. Hold and drag to move or duplicate several frames
@@ -54,13 +53,13 @@ pixel art, typography, brochures, logos, vector scenery, cards, social media, an
 **Export:** PNG (also transparent), JPEG, WebP, TIFF, SVG, layered PSD, OpenRaster, Aseprite, MP4, GIF, APNG, PNG sequence,
 sprite sheet, CBZ, and PDF with bleed and crop marks. CMYK is an approximation without an ICC profile, so ask for a proof print
 
-**Also:** a Gallery home screen widget and seasonal themes (Halloween, Winter, New Year, Valentine, Lunar New Year)
+**Also:** an element library (`.twlm`), a QR code maker, a colour theory wheel, and a Gallery home screen widget on Android
 
 ![The 38 artist brushes](images/brushes.jpg)
 
 ## Install
 
-You need **Android 8.0 or newer** on a **64-bit ARM (arm64-v8a)** device.
+On **Android** you need version 8.0 or newer on a **64-bit ARM (arm64-v8a)** device. For **Linux**, see below.
 
 1. Download the `.apk` file from the [releases page](https://github.com/mothstein/twinkle-studio/releases).
 2. Open it on your device. If Android asks, allow your browser or file manager to install apps.
@@ -68,12 +67,16 @@ You need **Android 8.0 or newer** on a **64-bit ARM (arm64-v8a)** device.
 
 To check your download, compare its SHA-256 hash with `SHA256SUMS.txt` in the same release.
 
+**Linux (64-bit PC):** on Ubuntu 22.04, Debian 12, or newer, download the `.deb` file and run
+`sudo apt install ./twinkle-studio_0.15.2_amd64.deb`. On other systems with glibc 2.35 or newer, unpack the `.tar.gz` file and run
+`bin/twinkle-studio`. There is no Windows or macOS version yet.
+
 ## Good to know
 
 - The app speaks **English, Indonesian, Simplified and Traditional Chinese, Japanese, Spanish, and Brazilian Portuguese**. It
   follows your system language and uses English for any other. The five newest translations have not been checked by native speakers
   yet, so corrections are welcome.
-- Projects from older versions open in 0.9.9. Projects made in the old *Modern* mode are kept unchanged and can be exported, but
+- Projects from older versions open in the newest one. Projects that use newer features need the version that added them. Projects made in the old *Modern* mode are kept unchanged and can be exported, but
   not edited.
 - Uninstalling the app also deletes the projects stored inside it, so make a backup first.
 - Images, audio, and video are chosen through the system file picker; the app does not ask for access to your gallery.

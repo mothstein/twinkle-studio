@@ -1,5 +1,74 @@
 # Changelog
 
+Every version is a free beta for testing. [Why there is no 1.0 yet](https://mothstein.github.io/twinkle-studio/#not-yet).
+
+## 0.15.2 (December 29, 2026)
+
+- **The eraser has its own size**, separate from brush and pencil on every kind of canvas. Its size button and preview look different too.
+- **Tool and color drawers:** the arrows no longer cover a tool or color, and nothing is cut off at the edges.
+- The pixel art palette shows its last color in full, and transparent canvases have clean corners.
+- First build for **Linux desktops**.
+
+## 0.15.1 (December 29, 2026)
+
+- **Timelapse:** the camera holds still in every cut. The shutter and typing sounds are gone, so videos come silent and ready for your own music.
+
+## 0.15.0 (December 29, 2026)
+
+A tidier layout on phone and desktop. Nothing was removed; tools used less often sit one tap deeper.
+
+- **Tool drawer:** one button with a blue ring always shows the tool in use. Tap it for six groups: Brush, Shape, Select, Retouch, Canvas, and Color.
+- **Wide screens:** tool groups on the left, panels on the right, and Layers can stay open next to one other panel.
+- **Crop:** one tool for the canvas or the active layer. Layer crops use a mask, so you can undo them later.
+- **Snapping:** rotate in steps of 15°, 45°, or 90°, and snap to objects, pictures, the canvas, guides, or the grid.
+- **Node Editor** opens below the canvas on wide screens and full screen on phones.
+- Simpler Gallery and Settings.
+
+## 0.14.0 (December 29, 2026)
+
+- **Node Editor:** wire effects together, branch and mix them, and see the result of every node. Comes with 12 examples.
+- **Multiple exposure** with up to four photos, burnt film, old lens halos, and light beams.
+- **Fire, smoke and ink, stirred liquid, and energy bursts** computed as real flow.
+- **Procedural textures** with 20 patterns, plus lightning, fractals, and galaxies.
+- **22 selection and cursor elements**, some of them animated.
+
+## 0.13.0 (December 29, 2026)
+
+- **Shape Builder**, text that fills a shape, blends between shapes, hatching, construction lines, image tracing, and editing many points at once.
+- **Print color:** a Color tab for the whole artwork, CMYK by paper type, spot inks, cut lines, and varnish in PDF. CMYK is still an approximation without an ICC profile.
+- **Screen printing films:** one page per ink, with underbase, halftone, trapping, and registration marks.
+- **Floor plans** with real units and scale, automatic dimensions, and 24 symbols.
+- **Timelapse export** to MP4 or GIF: full, 30 seconds, 15 seconds, or fast cuts.
+
+## 0.12.1 (December 29, 2026)
+
+- Text edited through Text style no longer disappears. Text lost this way returns when you open the project.
+- Buttons in notifications are readable in both themes, and thick lines and 3D bodies have smooth edges.
+- Moving and zooming 3D typography is much smoother.
+
+## 0.12.0 (December 29, 2026)
+
+- **New icon and a simpler interface** in every workspace. The seasonal theme was removed.
+- **Background removal** on the device, with edges refined down to hair and fur.
+- **Selection:** free, polygon, and magnetic lasso, quick brush, object, color range, and saved selections.
+- **20 new effects**, 103 in total, including color ASCII, code rain, 3D repeater, and automatic outline.
+- **Typography:** 3D bodies, long shadows, perspective that stays editable, and 14 poster templates.
+- **36 shapes**, new rulers, an element library, and a QR code maker.
+
+## 0.11.0 (December 29, 2026)
+
+- **43 photo effects** in six families, 42 presets, and a randomizer.
+- **18 photography templates** with photos you can swap in one step.
+- Effect sliders show a quick preview first, then sharpen in the background.
+
+## 0.10.9 (December 27, 2026)
+
+- **Automatic in-betweens for bones:** set two poses and the frames between them fill in, with a choice of eases.
+- **Drag mode:** pull a hand or foot and the elbow or knee follows. Lock a foot so it does not slide.
+- **Sway** for hair, tails, and clothes, and a pose library with six ready-made motions.
+- **Opacity for pixel art brushes.**
+- Much faster zooming on transparent canvases, and faster playback after an edit.
+
 ## 0.9.9 (December 25, 2026)
 
 Seven languages, legal pages, and bug fixes on the way to 1.0.0. No new drawing tools in this version.
